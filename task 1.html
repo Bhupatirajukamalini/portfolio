@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bhupatiraju Kamalini | Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#fff;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#2563eb;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#2563eb;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+color:white;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:72px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.hero h2{
+font-size:32px;
+color:#dbeafe;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 35px;
+background:#fff;
+color:#2563eb;
+text-decoration:none;
+border-radius:30px;
+font-size:18px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+.btn-outline{
+background:#ffcc00;
+color:#000;
+}
+
+.btn-outline:hover{
+background:#ffd633;
+}
+
+/* COMMON */
+
+section{
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#2563eb;
+margin-bottom:50px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+line-height:1.8;
+}
+
+/* EDUCATION */
+
+.education-item{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-left:6px solid #2563eb;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.education-item h3{
+color:#2563eb;
+margin-bottom:10px;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.skill{
+background:white;
+padding:30px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+}
+
+.skill i{
+font-size:45px;
+color:#2563eb;
+margin-bottom:15px;
+}
+
+/* CERTIFICATIONS */
+
+.cert-list li{
+margin:15px 0;
+font-size:18px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project h3{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact-card{
+background:white;
+padding:40px;
+text-align:center;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-card p{
+margin:15px 0;
+font-size:18px;
+}
+
+.social-icons{
+margin-top:20px;
+}
+
+.social-icons a{
+font-size:32px;
+margin:0 15px;
+color:#2563eb;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+color:#0f172a;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.title{
+font-size:32px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Kamalini</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#certifications">Certificates</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HOME -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Bhupatiraju Kamalini</h1>
+
+<h2>B.Tech Student | Python Learner | Web Developer</h2>
+
+<p>
+Passionate about technology, programming, web development,
+and continuous learning. Seeking opportunities to apply my
+technical skills and grow in the software industry.
+</p>
+
+<div class="buttons">
+<a href="#about" class="btn">About Me</a>
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+Motivated B.Tech student seeking an entry-level opportunity
+to apply technical knowledge, problem-solving skills, and
+willingness to learn in a professional environment.
+</p>
+
+<br>
+
+<p>
+Strong foundation in Python, Java, HTML, CSS and Cyber Security.
+Quick learner with good communication skills, teamwork,
+patience and time management abilities.
+</p>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="education-item">
+<h3>Bachelor of Technology</h3>
+<p>Aditya College of Engineering and Technology</p>
+<p>2024 – 2028 (Expected)</p>
+<p><strong>Percentage:</strong> 81.30%</p>
+</div>
+
+<div class="education-item">
+<h3>Intermediate</h3>
+<p>Sri Chaitanya Junior College</p>
+<p>2024</p>
+<p><strong>Percentage:</strong> 94.6%</p>
+</div>
+
+<div class="education-item">
+<h3>SSC</h3>
+<p>AFDT High School</p>
+<p>2022</p>
+<p><strong>Percentage:</strong> 82.50%</p>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">
+<i class="fab fa-python"></i>
+<h3>Python</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-java"></i>
+<h3>Java</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-html5"></i>
+<h3>HTML</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-css3-alt"></i>
+<h3>CSS</h3>
+</div>
+
+<div class="skill">
+<i class="fab fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill">
+<i class="fas fa-shield-alt"></i>
+<h3>Cyber Security</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+<h2 class="title">Certifications</h2>
+
+<div class="card">
+
+<ul class="cert-list">
+<li>Python Programming Certification</li>
+<li>HTML & CSS Certification</li>
+<li>Cyber Security Fundamentals</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Personal Portfolio Website</h3>
+<p>
+Developed a responsive personal portfolio website using
+HTML and CSS to showcase education, skills and projects.
+</p>
+</div>
+
+<div class="project">
+<h3>Student Management System</h3>
+<p>
+Built a student management application using Python for
+maintaining academic records and student information.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact-card">
+
+<p><strong>Name:</strong> Bhupatiraju Kamalini</p>
+
+<p><strong>Email:</strong> kamalinibhupatiraju@gmail.com</p>
+
+<p><strong>Phone:</strong> 9052054707</p>
+
+<p><strong>Location:</strong> Andhra Pradesh, India</p>
+
+<div class="social-icons">
+
+<a href="https://www.linkedin.com">
+<i class="fab fa-linkedin"></i>
+</a>
+
+<a href="mailto:kamalinibhupatiraju@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Bhupatiraju Kamalini | Portfolio Website</p>
+
+</footer>
+
+</body>
+</html>
